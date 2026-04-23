@@ -1,0 +1,60 @@
+<script>
+    //Questão 01//
+    let nome = "Seu nome";
+    let diasdevida = 18;
+    let estudante = true;
+
+    console.log(nome);
+    console.log(diasdevida);
+    console.log("Estudante?", estudante);
+
+    //Questão 02//
+    let a = 10;
+    let b = 5;
+
+    let soma = a + b;
+    let divisao = a / b;
+    let subtracao = a - b;
+    let multiplicacao = a * b;
+
+    console.log("Soma: ", soma);
+    console.log("Divisão: ", divisao);
+    console.log("Subtração: ", subtracao);
+    console.log("Multiplicação: ", multiplicacao);
+
+    //Questão 03//
+    let idade = 18;
+
+    if (idade => 18) {
+        console.log("Você é maior de idade.");
+    } else {
+        console.log("Você é menor de idade.");
+    }
+
+    //Questão 04//
+    // Exemplo 1
+    console.log(5 == "5");    // true (converte string para número)
+    console.log(5 === "5");   // false (tipos diferentes)
+
+    // Exemplo 2
+    console.log(true == 1);   // true (true vira 1)
+    console.log(true === 1);  // false (boolean diferente de número)
+
+    //Questão 05//
+    let nota = 7;
+
+    if (nota >= 7) {
+        console.log("Aprovado");
+    } else if (nota >= 5 && nota < 7) {
+        console.log("Recuperação");
+    } else {
+        console.log("Reprovado");
+    }
+
+    //Questão 06//
+    for (let i = 1; i <= 10; i++){
+        console.log(i);
+    }
+
+    //Questão 07//
+</script>
